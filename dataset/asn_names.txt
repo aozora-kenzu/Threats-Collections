@@ -11629,7 +11629,6 @@
 12556	Internet Solutions (Kenya) - Internet Solutions (Kenya), KE	KE
 12557	SimpleThings SimpleThings GmbH, DE	DE
 12559	ISIDE-AS BCC SISTEMI INFORMATICI S.P.A., IT	IT
-12561	IXN-AS - IX Networks B.V., NL	NL
 12564	CMBG-AS Council of Ministers, BG	BG
 12565	Groupe_LDLC GROUPE LDLC SA, FR	FR
 12566	SFR-BUSINESS-TEAM Societe Francaise Du Radiotelephone - SFR SA, FR	FR
@@ -11769,7 +11768,7 @@
 12770	KHB1 Federal State Budgetary Educational University of Higher Education "Pacific National University named after M.P.Danilovskiy", RU	RU
 12771	MEDIAMETRIE-AS MEDIAMETRIE S.A., FR	FR
 12772	ENFORTA-AS JSC "ER-Telecom Holding", RU	RU
-12773	MM-AS Meshnet ltd., UA	UA
+12773	MM-AS Meshnet ltd., RU	RU
 12774	PWN-ASN Wydawnictwo Naukowe PWN SA, PL	PL
 12775	JPCINET JPC Infonet Ltd, GB	GB
 12776	BVT Bank Vontobel AG, CH	CH
@@ -18752,7 +18751,7 @@
 20643	CZ-PILSFREESERVIS-AS PilsFree servis, s.r.o., CZ	CZ
 20645	PUREPEAK-ASN PurePeak Ltd., IL	IL
 20646	CELOX Plusnet GmbH, DE	DE
-20647	IPB IPB Internet Provider in Berlin GmbH, DE	DE
+20647	IPB Connaxion Germany GmbH, DE	DE
 20648	TMN-SA TMN SA, CH	CH
 20649	ASFIBERSUNUCU FS Veri Merkezi Internet Teknolojileri Limited Sirketi, TR	TR
 20650	IPNEXIA-AS IP NEXIA N.V., BE	BE
@@ -21657,7 +21656,6 @@
 23962	VNIX-AS-VN - Vietnam Internet Network Information Center, VN	VN
 23965	SYDCS-AS-AP - Sydney Catholic Schools, AU	AU
 23966	LDN-AS-PK - LINKdotNET Telecom Limited, PK	PK
-23967	PoD - Produce On Demand Inc. Streaming Contents Delivery Service Tokyo, JP	JP
 23968	AMALGAMATED-HOLDINGS-LIMITED-AP - Optus Customer Network, AU	AU
 23969	TOT-NET - TOT Public Company Limited, TH	TH
 23970	COMINDICO-BROADBAND-AP - SOUL Australia, AU	AU
@@ -30020,7 +30018,7 @@
 33791	TISPA - Tanzania Internet Service Providers Association - TISPA - Tanzania Internet Service Providers Association, TZ	TZ
 33795	KROBE-AS Liquid Systems Sp. z o.o., PL	PL
 33796	BNAA-AS BOLIGNET-AARHUS F.M.B.A., DK	DK
-33797	MEDIA-PLUS-LLC OOO WestCall Ltd., RU	RU
+33797	MEDIA-PLUS-LLC OOO WestCall Ltd., ZZ	ZZ
 33801	UKKO-AS Boldyn Networks Finland Holdings Oy, FI	FI
 33802	SafeCharge-AS Nuvei Consulting Services (Israel) Ltd., IL	IL
 33806	COMARCH-DE-AS Comarch AG, DE	DE
@@ -30420,7 +30418,7 @@
 34407	WAVECREST-AS01 Wavecrest Networks Limited, GB	GB
 34409	POLSKAPRESS-AS Polska Press Sp. z o.o., PL	PL
 34410	VANILLA-TELECOMS-LTD-MALTA-AS Vanilla Telecoms Ltd., MT	MT
-34411	e-publish-as JSC "E-Publish", RU	RU
+34411	NETWORK Artem Zinoviev, RU	RU
 34412	SABA-HOST Saba Abr Mizban LLC, IR	IR
 34413	Matrix Chess Limited, GB	GB
 34414	NOKIA-APAC Nokia Oyj, FI	FI
@@ -30530,7 +30528,7 @@
 34543	BCR Banca Comerciala Romana S.A, RO	RO
 34544	PL-AS-3PL 3.PL BARTOSZ LORENC, PL	PL
 34545	MTSLink Webinar Tehnologii OOO, RU	RU
-34546	DFQS-AS Asist Sp. z o.o., PL	PL
+34546	DFQS-AS - Asist Sp. z o.o., PL	PL
 34547	Telesmart-AS TELESMART TELEKOM DOO, MK	MK
 34548	ZFM-AS Kolibri 360 GmbH, DE	DE
 34549	MEER-AS meerfarbig GmbH & Co. KG, DE	DE
@@ -35953,7 +35951,7 @@
 40976	WW-INFORMATIK W & W Informatik GmbH, DE	DE
 40978	FCSH PJSC "Football Club "Shakhtar" (Donetsk)", UA	UA
 40979	ANEXIA-FIREWALL-AS Anexia Cloud Solutions GmbH, AT	AT
-40980	TELEMATICA Anexia Cloud Solutions GmbH, AT	AT
+40980	TELEMATICA Telematica Internet Service Provider GmbH, AT	AT
 40981	UNIVCG University of Montenegro, ME	ME
 40982	ZEITUNGSPROJEKT-AT-AS Mediengruppe "Oesterreich" GmbH, AT	AT
 40983	FTC-AS PE First Telecommunication Company, UA	UA
@@ -38755,7 +38753,7 @@
 44435	SAP-LABS-ISRAEL-LTD SAP Labs Israel Ltd., IL	IL
 44436	TED Toosee Ertebatat Damavand, IR	IR
 44437	Forhosting Angelo Kreikamp trading as Forhosting, NL	NL
-44438	MT-AS Muenchen Ticket GmbH, DE	DE
+44438	MT-AS Muenchen Ticket GmbH, ZZ	ZZ
 44439	Deksel Deksel Enterprises B.V., NL	NL
 44440	ADGAR-POSTEPU Real Estate Solutions Sp. z o.o., PL	PL
 44441	POSTMT-AS SIA PostMet, LV	LV
@@ -41584,7 +41582,7 @@
 47600	RUBIXDATACENTER RUBIX DATACENTER SAS, FR	FR
 47602	PROFISOL-AS Profisol Telecom S.R.L., RO	RO
 47603	damavand Zirsakht Pishro Abr Damavand Private Joint Stock Company, IR	IR
-47604	TEST-AS Meshnet ltd., UA	UA
+47604	TEST-AS Meshnet ltd., RU	RU
 47605	FNE-AS FNE-Finland Oy, FI	FI
 47606	IXSA Communications, Space & Technology Commission (Saudi Arabia), SA	SA
 47607	TARIS-AS Sinirli Sorumlu Taris Zeytin Ve Zeytinyagi Tarim Satis Kooperatifleri Birligi - Kisa Adi Taris Zeytin Ve Zeytinyagi Birligi, TR	TR
@@ -42097,7 +42095,6 @@
 48190	T2-EKATERINBURG-AS T2 Mobile LLC, RU	RU
 48192	ECS ECS corporate NV, BE	BE
 48193	DE-PITER-IX-FRANKFURT SIA "Piter-IX", LV	LV
-48194	NAVEST - Navest GmbH, CH	CH
 48195	BRIZ-AS Blokhin Evgeniy Aleksandrovich, RU	RU
 48196	MAN-CASTRES-AS IMS Networks SAS, FR	FR
 48197	UNISTREAM-AS UNISTREAM COMMERCIAL BANK (JSC), RU	RU
@@ -42173,7 +42170,6 @@
 48277	ESTP-AS Unified system of trade procedures Ltd., RU	RU
 48278	UKRDATACOM-NET-as UKRDATAKOM LTD, UA	UA
 48279	DELTANETUA-NET-as Delta-Net LLC, UA	UA
-48280	GLIX-AS - Tom Klein, DE	DE
 48281	daryagroup Abr Tose'eh Darya Group Company PJSC, IR	IR
 48282	VDSINA-AS Hosting technology LTD, RU	RU
 48283	SIDN-ANYCAST Stichting Internet Domeinregistratie Nederland, NL	NL
@@ -42803,7 +42799,7 @@
 49002	RUSPOST JSC "Russian Post", RU	RU
 49003	ENERGOS PJSC Perm Powersale Company, RU	RU
 49004	asympto Asympto Networks Kft., HU	HU
-49006	Systems SC ITNS.NET SRL, MD	MD
+49006	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 49007	PL-NET4ME-TR-AS Agnieszka Magda Marczak-Ipatow trading as NET4ME, PL	PL
 49008	ELSTIR-AS Elstir S.L., ES	ES
 49009	FFHH Freifunk Rheinland e.V., DE	DE
@@ -45113,7 +45109,7 @@
 51604	EKAT-AS JSC "ER-Telecom Holding", RU	RU
 51605	XS-SOFTWARE XS Software JSC, BG	BG
 51606	GLOBICO-AS Bezeq International Ltd., IL	IL
-51607	IpMedia-Sochi IpMedia Sochi LTD, RU	RU
+51607	IpMedia-Sochi IP.MEDIA-SOCHI LTD, RU	RU
 51608	FLSmidth-AS FLSmidth A/S, DK	DK
 51610	BM2ME Signet Bank AS, LV	LV
 51611	UA-NOTROUBLE-AS NOTROUBLE LLC, UA	UA
@@ -50191,7 +50187,6 @@
 57334	SATS-AS SPB State Unitary Enterprise "ATS Smolnogo", RU	RU
 57335	AS-CLUE Predicted Paths BV, NL	NL
 57337	VRT-AS VR Telecom SL, ES	ES
-57338	FLORIANELKE - Florian Elke, DE	DE
 57339	TAN-AS TAN Ltd., RU	RU
 57340	INTERSPACE-ASN TMN SA, CH	CH
 57341	FSC-UA-AS FINANCIAL COMPANY "FINANCIAL SOLUTIONS CENTER" LTD, UA	UA
@@ -50365,7 +50360,7 @@
 57533	DELTICOM-AG DELTICOM AG, DE	DE
 57534	ASAHMEDOV PE Ahmedov Alil Aliomarovich, RU	RU
 57535	RTV-AS RTV HD SRL, RO	RO
-57536	MICROLINK MICROLINK Laszczyk Michal, PL	PL
+57536	MICROLINK Michal Laszczyk trading as "MICROLINK", PL	PL
 57537	NETDSIGN-AS Net-D-Sign GmbH, DE	DE
 57538	PRB-AS Prokuratura-Republika-Bulgaria, BG	BG
 57539	MEGASERVER-AS eServer s.r.o., SK	SK
@@ -50913,7 +50908,7 @@
 58129	ACTINDO-AS actindo GmbH, DE	DE
 58130	AS-RSNET rsnet s.r.o., SK	SK
 58131	OSCE-AS Organization for Security and Co-operation in Europe, AT	AT
-58132	DIGIDEO-AS Marco Hubert Firsching trading as digideo Computerservice, DE	DE
+58132	IO16-AS Marco Hubert Firsching trading as digideo Computerservice, DE	DE
 58133	MTNS Lukas Mergenthaler, CH	CH
 58134	ASSVYAZSERVIS JSC Elektrosvyaz, RU	RU
 58135	ASKALUGAASTRAL AO Kaluga Astral, RU	RU
@@ -52394,8 +52389,8 @@
 59836	CBRE-EMEA CBRE Limited, GB	GB
 59839	BROMLEYNET Bromleynet Limited, GB	GB
 59840	BALTBANK-AS JSC "Alfa-Bank", RU	RU
-59841	PUBLIC-DNS-ASN SC ITNS.NET SRL, MD	MD
-59842	AS_BELIEVE_DIGITAL BELIEVE SAS, FR	FR
+59841	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
+59842	AS_BELIEVE_DIGITAL - BELIEVE SAS, FR	FR
 59843	OBone OnNet-Communications GmbH, DE	DE
 59845	TOP21SH-AS Top 21 Systemhaus GmbH, DE	DE
 59846	FGC-AS PJSC Rosseti, RU	RU
@@ -52893,7 +52888,7 @@
 60425	CGNET-AS-PL Capgemini Polska Sp. z o.o., PL	PL
 60426	WIGHTFIBRE WightFibre Limited, GB	GB
 60427	SYSTEM-NET-AS System-Net Sas, FR	FR
-60429	DN-IX Meshnet ltd., UA	UA
+60429	DN-IX Meshnet ltd., RU	RU
 60430	REDIX JSC "ER-Telecom Holding", RU	RU
 60431	PNO-AS PNO Solutions Limited, GB	GB
 60432	ASN-forisp NetJoin Srl, IT	IT
@@ -53025,7 +53020,7 @@
 60578	Nemetschek Nemetschek OOD, BG	BG
 60579	STM-CHT-AS AREAL. REGIONAL CENTER LIMITED LIABILITY COMPANY, RU	RU
 60580	PII "PROFI.RU" LLC, RU	RU
-60581	REBDACONS-AS SC ITNS.NET SRL, MD	MD
+60581	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 60582	WINTHER-AS Winther Wireless AB, SE	SE
 60583	CNE-AS SOCIETATEA NATIONALA NUCLEARELECTRICA SA BUCURESTI SUCURSALA CNE CERNAVODA, RO	RO
 60584	IN8INITY-AS IN8INITY GLOBAL LIMITED, GB	GB
@@ -53193,7 +53188,7 @@
 60759	IAASRUN-EMEA-AS Netsapiens International Limited, GB	GB
 60760	ECSUK-AS Experian Ltd, GB	GB
 60761	DAHAS-AS Daha Software SRL, RO	RO
-60762	IT1-HR-AS IT Jedan d.o.o., HR	HR
+60762	IT1-HR-AS - IT1-HR-AS, HR	HR
 60763	SIBIR-IX-RS Optizon Ltd, RU	RU
 60764	TK-Telecom Telecom Samara LLC, RU	RU
 60765	NEXTGENINNO ASPIDER SOLUTIONS INTERNATIONAL HOLDINGS LIMITED, MT	MT
@@ -67249,7 +67244,7 @@
 142021	NBORB-AS-AP - National Board of Revenue, Bangladesh, BD	BD
 142022	CWF-AS-AP - CRYSTAL WATERS FIBRE PTY LTD, AU	AU
 142023	NEXUSMongolia-AS-AP - NEXUS, MN	MN
-142024	HGCICLE-AS-AP - HGC GLOBAL COMMUNICAT IONS (CAMBODIA) COMPANY LIMIT ED, KH	KH
+142024	HGCICLE-AS-AP - HGC GLOBAL COMMUNICAT IONS (CAMBODIA) COMPANY LIMIT ED, HK	HK
 142025	VINFAST-VN - VINFAST Production and Trading Joint Stock Company, VN	VN
 142026	ISMOPTELTD-AS-AP - ISMO Pte. Ltd., SG	SG
 142027	TASKUS-AS-AP - TaskUs India Private Limited, IN	IN
@@ -80292,6 +80287,13 @@
 155144	DPL-AS-AP - DATAGENNIE PRIVATE LIMITED, IN	IN
 155145	JKNETWORKS-AS-AP - JK Networks (Private) Limited, PK	PK
 155146	RRFONLINE-AS-AP - RRF ONLINE, BD	BD
+155147	IDNIC-SDTI-ID - PT Sahabat Digital Telekomunikasi Indonesia, ID	ID
+155148	IDNIC-NIAOU-ID - PT Gunung Jimat Group, ID	ID
+155149	IDNIC-DACENID-ID - PT DATA CENTER PROVIDER, ID	ID
+155150	IDNIC-AXIONET-ID - PT AXIONET TEKNOLOGI INDONESIA, ID	ID
+155151	IDNIC-TIERRANET-ID - PT TIERRA MEDIA NETWORK, ID	ID
+155152	MASCOM-VN - Mascom Investment and Technology Joint Stock Company, VN	VN
+155153	HOLA-VN - Hola Group Co., Ltd., VN	VN
 196608	INTERNIC2 INTERNET AG Global Network, DE	DE
 196609	PCS PCS Professional Communication Systems GmbH, DE	DE
 196610	DECIX-Academy DE-CIX Management GmbH, DE	DE
@@ -80655,7 +80657,7 @@
 197165	HORIZONVPS-AS Khachatryan Armen Martirosovich, RU	RU
 197166	GOTSCHNA-AS Gotschna Limited, GB	GB
 197168	ASPHOSTBG-NET ASPhostBG Ltd, BG	BG
-197169	TaxNet-AS ZAO TaxNet, RU	RU
+197169	TaxNet-AS SKB Kontur Production JSC, RU	RU
 197170	TECHTIES-AS TechTies Inc., SC	SC
 197171	MEGATEL-AS MEGATEL Ltd., RU	RU
 197172	NICENETPLUS-AS "NICENET PLUS" ltd., UA	UA
@@ -80783,7 +80785,6 @@
 197297	GAMIGO-AS Gamigo AG, DE	DE
 197298	ATEL-LTDR Multifunctional Telecommunications Systems LTD, RU	RU
 197299	Novacard-NN-Grebnoy NovaCard JSC, RU	RU
-197300	Turbo-as - JAROSLAW JANCZAK trading as FHUP "TURBO", PL	PL
 197301	PARKNET-AS Parknet F.M.B.A., DK	DK
 197302	WARMTESERVICE Warmteservice Groep BV, NL	NL
 197303	OCS-AS OCS Group Limited, RU	RU
@@ -81825,7 +81826,7 @@
 198389	EASYNET-AS EASYNET.PL Sp. z o.o., PL	PL
 198390	FINAMTECH-TP-AS Joint Stock Company Investment Company FINAM, RU	RU
 198391	DANISH-IX Danmarks Tekniske Universitet, DK	DK
-198392	PICAS-KW Petrochemical Industries Co. /Shareholding Public, KW	KW
+198392	PICAS-KW Petrochemical Industries Company (PIC), KW	KW
 198393	NorgPol VIRTUAL TELECOM SP. Z O.O., PL	PL
 198394	GR1 Star Satellite Communications Company - PJSC, AE	AE
 198395	MINFIN-AS198395-AS Ministry of finance of Ukraine, UA	UA
@@ -83197,7 +83198,7 @@
 199836	masav-as Bank Clearing Center LTD, IL	IL
 199837	TREPSYSTEMAS Planetel Nordest SRL, IT	IT
 199838	EvolutionService Evolink srl, IT	IT
-199839	MIKENETWORKS-AS MikeNetworks S.a r.l.-S., LU	LU
+199839	MIKENETWORKS-AS Mike Marchal, BE	BE
 199840	BERKEL-AS Pieter Berkel, AU	AU
 199841	CARTHAGOSAT AVATEL TELECOM, SA, ES	ES
 199842	PANCOM-AS PANCOM Panek Przemyslaw, PL	PL
@@ -84158,7 +84159,6 @@
 200840	chronara-ai-8663 Chronara AI Ltd, GB	GB
 200841	LIVESTREAM Livestream Software Srl, RO	RO
 200842	PALIOR Palior UG (haftungsbeschraenkt), DE	DE
-200843	NSH-MGN-AS - New Stefal Holding SAS, FR	FR
 200844	SA-AS STUDENT AGENCY k.s., CZ	CZ
 200845	AVATEL-AS AVATEL TELECOM, SA, ES	ES
 200846	d-velop d.velop AG, DE	DE
@@ -85038,7 +85038,7 @@
 201760	BULLS Bulls Yatirim Menkul Degerler A.S., TR	TR
 201761	GS-NET ISP Alliance a.s., CZ	CZ
 201762	RBK-AS Royal Borough of Kingston Council, GB	GB
-201763	DAYHLTD-AS U FAI CHAN, MO	MO
+201763	DAYHLTD-AS - U FAI CHAN, MO	MO
 201764	MGMTP mgm technology partners GmbH, DE	DE
 201765	NECTMANIA-AS NECTMANIA NETWORK LIMITED, GB	GB
 201766	KNS-AS KNS Automatisering B.V., NL	NL
@@ -85425,7 +85425,6 @@
 202160	MBSVISION MBS Vision Ltd., BG	BG
 202161	PGDS-ASN1 M&G INVESTMENT MANAGEMENT LIMITED, GB	GB
 202162	iMad iMad Sp. z o.o., PL	PL
-202163	altarek - AL TAREK ENERGY SPC, OM	OM
 202164	NETCUBE Netcube LLC, RU	RU
 202165	PLARIUM-AS PLARIUM UKRAINE LLC, UA	UA
 202166	UKNETDOCS NetDocuments Limited, GB	GB
@@ -85718,7 +85717,7 @@
 202466	qbeeo QBE Management Services (UK) Limited, GB	GB
 202467	BISMANLAN-AS Nicholas Walz, US	US
 202468	AbrArvan-AS Noyan Abr Arvan Co. ( Private Joint Stock), IR	IR
-202469	CLOUD SC ITNS.NET SRL, MD	MD
+202469	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 202472	EPONET-AS E-PONET HURAS Robert, PL	PL
 202473	PSC-Net Patrick Stolzmann, DE	DE
 202474	SE-GENERIC-ASN Generic Mobile Systems Sweden AB, SE	SE
@@ -85757,7 +85756,7 @@
 202508	TR-Nord-As FoamLine LLC, RU	RU
 202509	CLOUDCITY Cloud City Oy, FI	FI
 202510	nwth North-western Trade House LLC, RU	RU
-202511	HOSTING SC ITNS.NET SRL, MD	MD
+202511	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 202512	AS-202512 Aramis A Eraslan, TR	TR
 202513	FastToledo Gestioniza Infraestructuras S.L., ES	ES
 202514	IT-KME KME srl, IT	IT
@@ -86252,7 +86251,7 @@
 203022	MEDIABROADCAST-GERMANY-AS MEDIA BROADCAST GmbH, DE	DE
 203023	KNL-23-203023 - Kawaii Networks LLC, US	US
 203024	gamelab Shakiba Teb Medical Technology LLC, IR	IR
-203025	ASN-COLOCATION SC ITNS.NET SRL, MD	MD
+203025	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 203026	PORTS Ports And Martime Organization, IR	IR
 203028	PRYMAS-NET PRYMAS INWESTYCJE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA, PL	PL
 203029	INFORMATEN Alec Putzmann, DE	DE
@@ -86701,7 +86700,7 @@
 203508	SATOPL SATO Polska Sp. z o.o., PL	PL
 203509	INNOPOLIS-AS ANO VO Universitet Innopolis, RU	RU
 203510	OMNICOMM Limited Liability Company "Omnicomm Technologies", RU	RU
-203511	AS-OZBAY OZBAY BILISIM INTERNET HIZMETLERI LIMITED SIRKETI, TR	TR
+203511	AS-OZBAY - OZBAY BILISIM INTERNET HIZMETLERI LIMITED SIRKETI, TR	TR
 203512	ds DEL Systems d.o.o, RS	RS
 203513	alibabacloud Alibaba Cloud (Singapore) Private Limited, SG	SG
 203514	ROSSKO ROSSKO-K Ltd., RU	RU
@@ -86812,7 +86811,7 @@
 203621	kuc-as Kramer & Crew GmbH & Co. KG, DE	DE
 203622	gsp GSP LLC, AZ	AZ
 203623	zerospace Fiber Services B.V., NL	NL
-203624	COLOCATION-CORPO SC ITNS.NET SRL, MD	MD
+203624	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 203625	EDOMS Internet Vikings International AB, SE	SE
 203626	TERAMONT-HOST ANGEL MIZAEL SEGOVIA SANSORES, MX	MX
 203627	POBEDA-AS Pobeda OOO, RU	RU
@@ -88264,7 +88263,7 @@
 205120	addooco Addooco IT Ltd, GB	GB
 205121	OleksandrKozlenko Oleksandr Kozlenko, UA	UA
 205122	planisware2 Planisware SA, FR	FR
-205124	COLOCATION SC ITNS.NET SRL, MD	MD
+205124	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 205125	IPv6-TUNNELBROKER-ASN IP MARKET - FZCO, AE	AE
 205126	LGO Leo Francois Jean-Baptiste Godard, FR	FR
 205127	EURO-NET-AS PP "Euronet", UA	UA
@@ -88936,7 +88935,7 @@
 205832	UltraNet ULTRANET sh.p.k, AL	AL
 205833	IR-AL-MUSTAFA Al-mustafa International University, IR	IR
 205834	dianet evolvit Solutions AB, SE	SE
-205835	COLOCATION SC ITNS.NET SRL, MD	MD
+205835	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 205836	azurita DITT REDMOVIL SL, ES	ES
 205837	SADADPSP-AS Sadad Electronic Payment Company P.J.S., IR	IR
 205838	IVB-Services Ivory van Boeschoten trading as IVB Netwerk, NL	NL
@@ -89004,7 +89003,7 @@
 205908	wareconsult wareconsult Verwaltungs GmbH trading as wareconsult GmbH & Co. KG, DE	DE
 205909	Phystrax-Network Phystrax Ltd, GB	GB
 205910	ASNEW McKinsey & Company Inc., CZ	CZ
-205911	HOSTING SC ITNS.NET SRL, MD	MD
+205911	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 205912	Visual-Idea-Network Lee Vi Lip Trading As Visual Idea Network, MY	MY
 205913	DIPLOMAT-AS Diplomat Tech d.o.o., BA	BA
 205914	NMHH-PUB-AS Nemzeti Media- es Hirkozlesi Hatosag, HU	HU
@@ -89103,7 +89102,7 @@
 206013	PINGDAY-ASN Pingday AB, SE	SE
 206014	RdemSystems SARL IPSET, FR	FR
 206015	VSCT-AS E-VOYAGEURS TECHNOLOGIES, FR	FR
-206017	HOSTING SC ITNS.NET SRL, MD	MD
+206017	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 206018	CHONG601-AS CHONG JIN YI, MY	MY
 206019	PKOLEASING PKO Leasing SA, PL	PL
 206020	VSDATA_SET VAST Data Ltd, IL	IL
@@ -89153,7 +89152,7 @@
 206065	FDI Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS, IR	IR
 206066	TELEDOM-AS Teledom LLC, RU	RU
 206067	H3GUK Hutchison 3G UK Limited, GB	GB
-206068	HOSTING SC ITNS.NET SRL, MD	MD
+206068	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 206069	CORNSEED Cornseed Limited, GB	GB
 206070	MROUTE Master Route LLC, US	US
 206071	EA-DE-COLOGNE Electronic Arts Limited, GB	GB
@@ -89170,7 +89169,7 @@
 206082	DANISH-CROWN-AS Danish Crown A/S, DK	DK
 206083	IPark Internet-Park Ltd, RU	RU
 206084	velosiot VELOS IOT JERSEY LIMITED, JE	JE
-206085	HOSTING SC ITNS.NET SRL, MD	MD
+206085	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 206086	RAYNET-AS Raynet SAS, FR	FR
 206088	ShqiponjaISP shqiponjaisp.al LLC, AL	AL
 206089	TELECOLANZA-AS TELECOLANZA, S.L., ES	ES
@@ -89612,7 +89611,7 @@
 206549	RTL2_Fernsehen RTL2 FERNSEHEN GMBH & CO. KG, DE	DE
 206550	CTCSAL CTC SAL, LB	LB
 206551	BUTTER Huangyou Verwaltungs GmbH, DE	DE
-206552	ITNS-COLOCATION SC ITNS.NET SRL, MD	MD
+206552	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 206553	Hikma Al-Hikma Pharmaceuticals LLC, JO	JO
 206554	CNXA Connexa A/S, DK	DK
 206555	BWI-GmbH BWI GmbH, DE	DE
@@ -89679,7 +89678,7 @@
 206619	ALPTIS ALPTIS Assurances SAS, FR	FR
 206620	DE-EPXCLOUD EPX Ehrhardt + Partner Xtended GmbH, DE	DE
 206621	ITKarkas-AS IT-KARKAS LLC, UA	UA
-206622	ITNS-TECHNOLOGIES SC ITNS.NET SRL, MD	MD
+206622	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 206623	Contrust-Solutions Contrust Solutions S.R.L., MD	MD
 206624	Kamstrup Kamstrup A/S, DK	DK
 206625	EHI-AME-AS Enterprise Holdings, Inc., US	US
@@ -89886,7 +89885,7 @@
 206844	RIKS Riigi Info- ja Kommunikatsioonitehnoloogia Keskus, EE	EE
 206845	BAKULEV-CENTER-AS "FSBI "SCCS of A. N. Bakulev" of the Ministry of Health of the Russian Federation", RU	RU
 206846	ZINGAYA-AS Voximplant, Inc., US	US
-206847	TRANZIT SC ITNS.NET SRL, MD	MD
+206847	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 206848	UKCDN Clouvider Limited, GB	GB
 206849	OYUNYONETICISI OyunYoneticisi Marketing LTD, TR	TR
 206850	neoflex NEOFLEX CONSULTING JSC, RU	RU
@@ -90499,7 +90498,7 @@
 207495	saforwifi Safor Wifi, SL, ES	ES
 207496	DIGITECH-RU-AS DIGI TECH LLC, RU	RU
 207497	cesrey Cesrey Bilisim Teknolojileri Anonim Sirketi, TR	TR
-207498	DE-EXPERT Expert Mark GmbH, DE	DE
+207498	DE-EXPERT EXPERT MARK FZ-LLC, AE	AE
 207499	ARCWARE ARCWARE GmbH, DE	DE
 207500	MARTCOM-AS Mirela Bugdol trading as FHU Martcom, PL	PL
 207501	BIKIN-AS Bikinskie Elektronnye Systemy OOO, RU	RU
@@ -90899,8 +90898,8 @@
 207943	LSW LSW Netz Verwaltungs-GmbH trading as LSW Netz GmbH & Co. KG, DE	DE
 207944	capeta-system CAPETA-SYSTEM, S.L., ES	ES
 207945	CNI CNI Group s.r.o., CZ	CZ
-207946	ASHUECK Hydro Building Systems Ludenscheid GmbH, DE	DE
-207947	KARLUNLIMITED Karl Unlimited AB, SE	SE
+207946	ASHUECK Hydro Building Systems Germany GmbH, DE	DE
+207947	KARLUNLIMITED - Karl Unlimited AB, SE	SE
 207948	BrestIX BrestIX, FR	FR
 207949	AFD Agence Francaise de Developpement EPIC, FR	FR
 207950	NSK-AS Nemzeti Sportugynokseg Nonprofit Zrt., HU	HU
@@ -91467,7 +91466,7 @@
 208556	UM-KATOWICE-PL-AS Urzad Miasta Katowice, PL	PL
 208557	COI-ZIR Centralny Osrodek Informatyki, PL	PL
 208558	UAOTPL-AS OTP Leasing LLC, UA	UA
-208559	ipbcdn IPB Internet Provider in Berlin GmbH, DE	DE
+208559	ipbcdn Connaxion Germany GmbH, DE	DE
 208560	Sepehrnet SEPEHR NET IRANIAN PJSC, IR	IR
 208561	IQOPTION-SC IQBROKER EUROPE LTD, CY	CY
 208562	ALTEHOLZ Thorsten Alteholz, DE	DE
@@ -92328,7 +92327,7 @@
 209475	Savoye SAVOYE SASU, FR	FR
 209476	SKOLKOVO-AS Non-commercial organization "Foundation for Development of the Center for Elaboration and Commercialization of New Technologies", RU	RU
 209478	SYSPROVIDER Leyre Rivera Martin, ES	ES
-209479	GTO GROUPE TELECOMS DE L OUEST SAS, FR	FR
+209479	GTO KOESIO Networks SAS, FR	FR
 209480	smartweb-AS Smart Weblications GmbH, DE	DE
 209481	Denghaoyu HaoYu Deng, CN	CN
 209482	FOXCLOUDMD FOXCLOUD COMMUNICATIONS SRL, MD	MD
@@ -92780,7 +92779,7 @@
 209942	Airalo AIRGSM PTE. LTD, SG	SG
 209943	INSYST InSyst GmbH, DE	DE
 209944	EJX Contrust Solutions S.R.L., MD	MD
-209945	MDIX SC ITNS.NET SRL, MD	MD
+209945	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 209946	ALINDA-AS ALINDA LLC, UA	UA
 209947	mwifi M-wifi internet s.r.o., CZ	CZ
 209948	AS Power Vision ISP S.a.r.l., LB	LB
@@ -92858,7 +92857,7 @@
 210024	RIA_TOLL_SYSTEM ITA Engineering OOD, BG	BG
 210025	XXSL Alice Cat Research Ltd, GB	GB
 210026	IT-MOD_AS Ministero della Difesa, IT	IT
-210027	HOSTING SC ITNS.NET SRL, MD	MD
+210027	Fostera-Digital-SRL SC ITNS.NET SRL, MD	MD
 210028	cs LLC "Complex Systems", RU	RU
 210029	HHU Heinrich-Heine-Universitaet Duesseldorf, DE	DE
 210030	ANCELADE Marc MOREAU, FR	FR
@@ -95112,7 +95111,6 @@
 212444	Bross-Telecom LLC BROSS-TELECOM, UZ	UZ
 212446	caciltd CACI Ltd, GB	GB
 212447	SENECA Seneca B.V., NL	NL
-212448	turkbil - Turkbil Teknoloji Ltd. Sti., TR	TR
 212449	erate Erate AS, NO	NO
 212450	OVERCLOCKHOST Juan Thielmann, ES	ES
 212451	RMDK-AS SIA "RMDK", LV	LV
@@ -95229,7 +95227,7 @@
 212576	CLHosting CL Hosting SAS, FR	FR
 212577	CATALIN-AS Corozanu Catalin, RO	RO
 212578	SMEDIA SPECIES MEDIA MARKETING SL, ES	ES
-212579	IPEXIA-AS Koesio Aura Telecom SAS, FR	FR
+212579	IPEXIA-AS KOESIO Networks SAS, FR	FR
 212580	CORUNET cupaco GmbH, CH	CH
 212581	BIDFX SGX FX SYSTEMS UK LIMITED, GB	GB
 212582	beON beON consult GmbH, DE	DE
@@ -97337,9 +97335,8 @@
 214989	HKMatt-AS Hau Kit Wong, HK	HK
 214990	az_goline GO LINE LLC, AZ	AZ
 214991	ULTRANET Killean Jor LTD, IL	IL
-214992	RDDG-NET-AS - Malte Reddig, DE	DE
 214993	DPSH Dade Pardazan Shabake Hamon PJS, IR	IR
-214994	HectorCuellarVerdet Hector Cuellar Verdet, ES	ES
+214994	HectorCuellarVerdet - Hector Cuellar Verdet, ES	ES
 214996	netcup netcup GmbH, DE	DE
 214997	ITDLZ Landesamt fuer Digitalisierung Breitband und Vermessung, DE	DE
 214998	EMKC Ertebatat Modern Kavir PJSC, IR	IR
@@ -97804,7 +97801,7 @@
 215528	INFOGENIUS-AS InfoGenius SAS, FR	FR
 215529	NoNoBzH Arnaud TARDY, FR	FR
 215530	KEVINOWO-NETWORK CHANG SHIH HUNG, TW	TW
-215531	KOMUTA-ASN Komuta Savunma Yuksek Teknoloji Limited Sirketi, TR	TR
+215531	KOMUTA-ASN - Komuta Savunma Yuksek Teknoloji Limited Sirketi, TR	TR
 215533	zaitoontech LLC Zaitoon technology, TJ	TJ
 215534	ING-AS PLAZMATELEKOM LLC, RU	RU
 215535	JAHAN-AS JAHAN NIK PENDAR CO., IR	IR
@@ -98003,7 +98000,7 @@
 215748	Westeros Westeros Communications (THAILAND) CO., LTD., TH	TH
 215749	BILHOST Bilhost Bilisim Teknolojileri A.S., TR	TR
 215750	TENONET DAQIAN HUANG, CN	CN
-215751	GTS Gorodskie Televizionnye Seti LLC, RU	RU
+215751	GTS - Gorodskie Televizionnye Seti LLC, RU	RU
 215752	Uright-AS Xu Zhi Chang, CN	CN
 215753	ASLOTOFDATA Lot of Data SAS, FR	FR
 215754	FIBREWAVE-CUST Fiberwave Broadband Ltd, GB	GB
@@ -98562,7 +98559,7 @@
 216380	Rayan-Dadeh Rayan Dadeh Negar Dena LLC, IR	IR
 216381	AXIANS Axians IT Services AG, CH	CH
 216382	LAYER LAYER MARKETING SERVICES L.L.C, AE	AE
-216383	OnlineServer2 ONLINE SERVER TELEKOMUNIKASYON LIMITED SIRKETI, TR	TR
+216383	OnlineServer ONLINE SERVER TELEKOMUNIKASYON LIMITED SIRKETI, TR	TR
 216384	K-TELCO_AS K-TELCO LLP, KZ	KZ
 216385	DIJITALBILISIM Dijital Bilisim Teknoloji Hizmetleri San. Tic. Ltd. Sti., TR	TR
 216386	CARIBIAN-AS Aleksandr Kuznetsov, UA	UA
@@ -98614,7 +98611,6 @@
 216434	aity aity AG, CH	CH
 216435	PLIMMOBILE-AS Plim Mobile Telecom LLC, US	US
 216436	surface Surface Net Limited, TR	TR
-216437	BRILLBAND-AS - Brillband Limited, GB	GB
 216438	HLNETWORKING-AS Raphael LAURENS, FR	FR
 216439	LOKALNA-NET Lokalna.net sp. z o.o., PL	PL
 216440	HOOP7NETWORK-AS 7Hoop Network Telecom LLC, US	US
@@ -98650,6 +98646,27 @@
 216473	net-host Bashinskii Vadim Ruslanovich, KZ	KZ
 216474	AS-SERVERMANAGEMENTPANEL Moritz Mantel trading as Nerdscave, DE	DE
 216475	nktelecom NKtelecom INC, US	US
+217931	BREPO Brepo Sp. z o.o., PL	PL
+217932	UP-LED-AS UP LED sp. z o. o., PL	PL
+217933	ANGEL-NET ANGEL MESH LTD, GB	GB
+217934	TECHDUCK TechDuck Inc., US	US
+217935	VENTRIXA-DIGITAL VENTRIXA DIGITAL LTD, GB	GB
+217936	AI7KU Panagiotis Michail Plessas, GR	GR
+217937	FR-VICTORBOISRA-20261127 Victor Boisrame, FR	FR
+217938	KL-KDP Kaspersky Lab Switzerland GmbH, CH	CH
+217939	ANYHOP-AS ANYHOP LTD, GB	GB
+217940	MY-NETWORK SEUNGHWAN GWON, KR	KR
+217941	OVH-TEST OVH SAS, FR	FR
+217942	BEA-AS Bayanova Elizaveta Alekseevna, RU	RU
+217943	IRAQISYSTEM-LLC Iraqi system company for information technology and modern techniques Ltd, IQ	IQ
+217944	TJ-PESHARAVIASR-20261114 Pesharavi Asr LLC, TJ	TJ
+217945	WEXNET ILIA KARAKULOV, RU	RU
+217946	BWN-AS JIANG Zhouyuan, CN	CN
+217947	Madoka-Network Dmitrii Pavlidi, RU	RU
+217948	Velantis Velantis Ltd., BZ	BZ
+217949	DEDINETWORKS Dedi Networks LTD, GB	GB
+217950	AS3303 HUPAC INTERMODAL SA, CH	CH
+217951	CLICKUSTA LLC CLICKUSTA, AZ	AZ
 217952	BLUEHORIZON BlueHorizon Data Limited, SC	SC
 217953	KRUSINEK-AS Krzysztof Rusinek, PL	PL
 217954	TES286-AS Xin Hu, CN	CN
@@ -100150,7 +100167,7 @@
 219478	IntraceX Martin Roth, DE	DE
 219479	MeGunes Mehmet Eren Gunes, TR	TR
 219480	nfdns shuai wang, CN	CN
-219481	Sinlege Krzysztof Manczak, PL	PL
+219481	Sinlege Sinlege sp. z o.o., PL	PL
 219482	CONULTINC-GROUP Consultinc Group LLC, US	US
 219483	JOSE-AS JOSE WANG, SG	SG
 219484	RIPE-HJC-AS-ID PT HOBIMU JADI CUAN, ID	ID
@@ -111565,6 +111582,8 @@
 275329	AS275329 - LHFGU5, BR	BR
 275330	AS275330 - RGFPO8, BR	BR
 275331	AS275331 - CROAL28, BR	BR
+275332	AS275332 - WAD20, BR	BR
+275333	AS275333 - AJSJU39, BR	BR
 275549	AS275549 - JCC162, MX	MX
 275550	AS275550 - SPJ8, MX	MX
 275552	AS275552 - JNM16, MX	MX
@@ -123457,3 +123476,4 @@
 403291	AS-MAXHQ - MaxHQ, CA	CA
 403292	BAMBOO-HEALTH - Bamboo, US	US
 403293	JSO-ASN - Office, US	US
+403294	LWL-ASN-01 - Leland's, US	US
